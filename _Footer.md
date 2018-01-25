@@ -1,1 +1,1 @@
-Mindustry is a open-source game. the real github project is [here](https://github.com/Anuken/Mindustry)
+**Mindustry is a open-source game. the real github project is [here](https://github.com/Anuken/Mindustry).**
